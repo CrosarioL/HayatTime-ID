@@ -1,0 +1,95 @@
+name: Post next HayatTime Indonesia video
+
+on:
+  schedule:
+    # posting times 04:47, 09:47, 12:47 UTC = 11:47, 16:47, 19:47 WIB
+    # GitHub often runs schedules late or skips them, so this wakes every 20 minutes;
+    # slot.py lets only the first run after each posting time post.
+    - cron: '7,27,47 * * * *'
+  repository_dispatch:
+    # outside wake-up ping (type 'tick'); posts only if a posting time is due
+    types: [tick]
+  workflow_dispatch:
+    inputs:
+      now:
+        description: 'Post immediately, even if something posted in the last 50 minutes'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write   # to start the stats refresh after posting
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Is a post due?
+        uses: actions/checkout@v4
+        with:
+          ref: main   # latest commit, not the one from when this run was queued (prevents double posts)
+          path: probe
+          sparse-checkout: |
+            slot.py
+            last_slot.txt
+          sparse-checkout-cone-mode: false
+
+      - name: Check posting time
+        id: slot
+        env:
+          SLOTS: '04:47,09:47,12:47'
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 probe/slot.py probe/last_slot.txt
+
+      - uses: actions/checkout@v4
+        if: steps.slot.outputs.due == 'true'
+        with:
+          ref: main   # latest commit, so a run queued behind another sees what it already posted
+
+      - name: Post the next video
+        if: steps.slot.outputs.due == 'true'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python3 post.py ${{ github.event.inputs.now == 'true' && '--now' || '' }}
+
+      - name: Post the next story
+        if: always() && steps.slot.outputs.due == 'true'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 stories.py || true   # a story problem never blocks the reels
+
+      - name: Save queue progress
+        if: always() && steps.slot.outputs.due == 'true'
+        run: |
+          echo "${{ steps.slot.outputs.slot }}" > last_slot.txt
+          git config user.name "hayattime-bot"
+          git config user.email "hayattime-bot@users.noreply.github.com"
+          git add queue.json last_slot.txt stories.json 2>/dev/null || git add queue.json last_slot.txt
+          git diff --cached --quiet || git commit -m "Posted: update queue"
+          for i in 1 2 3 4; do
+            git push && break
+            # someone else (stats, the TikTok script) changed queue.json meanwhile: merge, don't lose our "posted" mark
+            cp queue.json /tmp/ours.json
+            [ -f stories.json ] && cp stories.json /tmp/ours_stories.json
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 merge_queue.py /tmp/ours.json
+            [ -f /tmp/ours_stories.json ] && python3 stories.py --merge /tmp/ours_stories.json
+            echo "${{ steps.slot.outputs.slot }}" > last_slot.txt
+            git add queue.json last_slot.txt stories.json 2>/dev/null || git add queue.json last_slot.txt
+            git diff --cached --quiet || git commit -q -m "Posted: update queue (merged)"
+            sleep 3
+          done
+
+      - name: Refresh dashboard stats
+        if: always() && steps.slot.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stats.yml -R ${{ github.repository }} || true

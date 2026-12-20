@@ -1,0 +1,40 @@
+name: Stats
+
+# Read-only: saves views/likes for recent posts into stats.json for Posting HQ. Never posts.
+on:
+  workflow_run:
+    workflows: ['Post next HayatTime video']
+    types: [completed]
+  schedule:
+    - cron: '41 */6 * * *'
+  push:                       # queue changes show on Posting HQ within minutes
+    branches: [main]
+    paths: ['queue.json', 'content_map.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect stats
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          SLOTS: '04:47,09:47,12:47'
+        run: pip install -q pillow imageio-ffmpeg && python3 stats.py
+      - name: Save stats.json
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git add stats.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Stats snapshot"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
