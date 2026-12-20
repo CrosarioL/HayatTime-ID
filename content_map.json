@@ -1,6 +1,14 @@
 {
- "hayattime_id_claim1_tribunal.mp4": {
-  "idea": "Claim 1 tribunal",
-  "format": "tribunal"
- }
+  "hayattime_id_claim1_tribunal.mp4": {
+    "idea": "Claim 1 tribunal",
+    "format": "tribunal"
+  },
+  "hayattime_id_claim_2_tribunal.mp4": {
+    "idea": "Klaim 2: Al-Qur'an menjiplak Alkitab",
+    "format": "Persidangan"
+  },
+  "hayattime_id_clothes_dua.mp4": {
+    "idea": "Doa memakai pakaian",
+    "format": "Animasi doa"
+  }
 }
