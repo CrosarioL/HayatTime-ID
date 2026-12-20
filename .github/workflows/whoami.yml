@@ -7,4 +7,4 @@ jobs:
       - env:
           T: ${{ secrets.META_TOKEN }}
         run: |
-          curl -sG "https://graph.facebook.com/v24.0/3409209429375920/owned_instagram_accounts" --data-urlencode "fields=id,username" --data-urlencode "access_token=$T" | python3 -c "import json,sys;d=json.load(sys.stdin);print([(x.get('id'),x.get('username')) for x in d.get('data',[])] or d.get('error',{}).get('message'))"
+          for u in hayattime.arb hayattime.fr; do curl -sG "https://graph.facebook.com/v24.0/17841464329213321" --data-urlencode "fields=business_discovery.username($u){id,username}" --data-urlencode "access_token=$T" | python3 -c "import json,sys;d=json.load(sys.stdin);b=d.get('business_discovery');print('ACCT',(b['id'],b['username']) if b else d.get('error',{}).get('message'))"; done
