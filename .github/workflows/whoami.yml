@@ -1,0 +1,10 @@
+name: List Instagram accounts (read-only)
+on: workflow_dispatch
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.META_TOKEN }}
+        run: |
+          curl -sG "https://graph.facebook.com/v24.0/3409209429375920/owned_instagram_accounts" --data-urlencode "fields=id,username" --data-urlencode "access_token=$T" | python3 -c "import json,sys;d=json.load(sys.stdin);print([(x.get('id'),x.get('username')) for x in d.get('data',[])] or d.get('error',{}).get('message'))"
