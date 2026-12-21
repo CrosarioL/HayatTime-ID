@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "file": "hayattime_id_hadith_1.jpg",
+  "status": "pending",
+  "priority": 1,
+  "sha": "ad17d2febaf91012e8d24322a4e54c8395b65fb3ced1c0965d8d2419e6ab48b3",
+  "added_at": "2026-12-21T09:59:44Z"
+ },
+ {
+  "file": "hayattime_id_hadith_2.jpg",
+  "status": "pending",
+  "priority": 1,
+  "sha": "21cb901087830ff0da607caf3804058fddd320162ee826e0525b65d78e6ac2af",
+  "added_at": "2026-12-21T09:59:44Z"
+ },
+ {
+  "file": "hayattime_id_update_soon.jpg",
+  "status": "pending",
+  "priority": 1,
+  "sha": "1ff805d8d53e1b8ad57a451f2a69b1b92bbaffaeeb4889d0379ea6a07e91f626",
+  "added_at": "2026-12-21T09:59:44Z"
+ },
+ {
+  "file": "hayattime_id_android_soon.jpg",
+  "status": "pending",
+  "priority": 1,
+  "sha": "1133c0b366997c45211424fb003402a2f83f8d722a2c86f25ec7cc0a97c7d9ad",
+  "added_at": "2026-12-21T09:59:44Z"
+ }
+]
