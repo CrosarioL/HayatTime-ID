@@ -1,9 +1,13 @@
 {
-  "name": "HayatTime Indonesia",
-  "ig_user_id": "17841464329213321",
-  "fb_page_id": "",
-  "trials": false,
-  "facebook": false,
-  "fb_stories": false,
-  "tiktok": {"mode": "studio", "privacy": "SELF_ONLY", "cta": "Download HayatTime gratis, link di bio 🔗"}
+ "name": "HayatTime Indonesia",
+ "ig_user_id": "17841464329213321",
+ "fb_page_id": "1424257417447776",
+ "trials": false,
+ "facebook": false,
+ "fb_stories": false,
+ "tiktok": {
+  "mode": "studio",
+  "privacy": "SELF_ONLY",
+  "cta": "Download HayatTime gratis, link di bio 🔗"
+ }
 }
