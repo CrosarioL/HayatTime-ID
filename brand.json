@@ -9,5 +9,10 @@
   "mode": "studio",
   "privacy": "SELF_ONLY",
   "cta": "Download HayatTime gratis, link di bio 🔗"
+ },
+ "fb_link_line": "📲 Download HayatTime di App Store 👉 https://apps.apple.com/app/id6752973195",
+ "fb_replace": {
+  "link di bio 👆": "link di atas 👆",
+  "link di bio": "link di atas"
  }
 }
