@@ -1,10 +1,19 @@
 [
  {
   "file": "hayattime_id_hadith_1.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "ad17d2febaf91012e8d24322a4e54c8395b65fb3ced1c0965d8d2419e6ab48b3",
-  "added_at": "2026-12-21T09:59:44Z"
+  "added_at": "2026-12-21T09:59:44Z",
+  "results": {
+   "ig": {
+    "id": "18186561811433735"
+   },
+   "fb": {
+    "id": "1503969398577255"
+   }
+  },
+  "posted_at": "2026-12-21T12:49:29Z"
  },
  {
   "file": "hayattime_id_hadith_2.jpg",
