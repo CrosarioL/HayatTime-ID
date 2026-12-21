@@ -1,18 +1,18 @@
 {
- "name": "HayatTime Indonesia",
- "ig_user_id": "17841464329213321",
- "fb_page_id": "1424257417447776",
- "trials": false,
- "facebook": true,
- "fb_stories": false,
- "tiktok": {
-  "mode": "studio",
-  "privacy": "SELF_ONLY",
-  "cta": "Download HayatTime gratis, link di bio 🔗"
- },
- "fb_link_line": "📲 Download HayatTime di App Store 👉 https://apps.apple.com/app/id6752973195",
- "fb_replace": {
-  "link di bio 👆": "link di atas 👆",
-  "link di bio": "link di atas"
- }
+  "name": "HayatTime Indonesia",
+  "ig_user_id": "17841464329213321",
+  "fb_page_id": "1424257417447776",
+  "trials": false,
+  "facebook": true,
+  "fb_stories": true,
+  "tiktok": {
+    "mode": "studio",
+    "privacy": "SELF_ONLY",
+    "cta": "Download HayatTime gratis, link di bio 🔗"
+  },
+  "fb_link_line": "📲 Download HayatTime di App Store 👉 https://apps.apple.com/app/id6752973195",
+  "fb_replace": {
+    "link di bio 👆": "link di atas 👆",
+    "link di bio": "link di atas"
+  }
 }
