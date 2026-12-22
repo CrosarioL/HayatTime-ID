@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime Indonesia",
- "updated": "2026-12-22T12:50:26Z",
+ "updated": "2026-12-22T14:40:21Z",
  "slots_utc": [
   "04:47",
   "09:47",
@@ -25,7 +25,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.id",
-   "followers": 674
+   "followers": 684
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -89,7 +89,7 @@
    },
    {
     "date": "2026-12-21",
-    "views": 64914
+    "views": 64916
    }
   ],
   "facebook": [
@@ -309,27 +309,27 @@
    }
   },
   "last_7_days": {
-   "views": 158809,
+   "views": 160485,
    "views/follow_type": {
-    "UNKNOWN": 22,
-    "FOLLOWER": 1550,
-    "NON_FOLLOWER": 157237
+    "UNKNOWN": 24,
+    "FOLLOWER": 1600,
+    "NON_FOLLOWER": 158861
    },
    "views/media_product_type": {
-    "STORY": 228,
-    "REEL": 158581
+    "REEL": 160241,
+    "STORY": 244
    },
-   "reach": 127618,
+   "reach": 128976,
    "reach/follow_type": {
-    "NON_FOLLOWER": 127429,
-    "FOLLOWER": 334
+    "FOLLOWER": 342,
+    "NON_FOLLOWER": 128783
    },
    "reach/media_product_type": {
-    "STORY": 104,
-    "REEL": 127618
+    "REEL": 128976,
+    "STORY": 109
    },
-   "accounts_engaged": 19240,
-   "total_interactions": 22931,
+   "accounts_engaged": 19773,
+   "total_interactions": 23298,
    "profile_links_taps": 0
   },
   "refused": {
@@ -404,16 +404,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK_dKKNN5X/",
-    "views": 116230,
-    "reach": 93425,
-    "likes": 9723,
-    "comments": 360,
+    "views": 116784,
+    "reach": 93612,
+    "likes": 9798,
+    "comments": 374,
     "shares": 312,
-    "saved": 1312,
-    "total_interactions": 12229,
+    "saved": 1322,
+    "total_interactions": 12336,
     "reels_skip_rate": 23.2,
     "avg_watch_time_s": 51.6,
-    "video_view_total_time_s": 4891935.7
+    "video_view_total_time_s": 4912668.5
    },
    "facebook": {
     "ok": true,
@@ -441,16 +441,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhKwwe4JdcE/",
-    "views": 43893,
-    "reach": 37198,
-    "likes": 6764,
-    "comments": 720,
-    "shares": 783,
-    "saved": 1973,
-    "total_interactions": 11003,
-    "reels_skip_rate": 25,
-    "avg_watch_time_s": 48.6,
-    "video_view_total_time_s": 1803297.9
+    "views": 44965,
+    "reach": 38167,
+    "likes": 6931,
+    "comments": 738,
+    "shares": 802,
+    "saved": 2017,
+    "total_interactions": 11280,
+    "reels_skip_rate": 25.1,
+    "avg_watch_time_s": 48.5,
+    "video_view_total_time_s": 1847297.1
    },
    "facebook": {
     "ok": true,
@@ -520,16 +520,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhMqGgsQ7CI/",
-    "views": 1217,
-    "reach": 917,
-    "likes": 98,
+    "views": 1236,
+    "reach": 929,
+    "likes": 99,
     "comments": 7,
-    "shares": 42,
+    "shares": 45,
     "saved": 25,
-    "total_interactions": 185,
-    "reels_skip_rate": 56.9,
-    "avg_watch_time_s": 47.7,
-    "video_view_total_time_s": 43930.9
+    "total_interactions": 189,
+    "reels_skip_rate": 56.7,
+    "avg_watch_time_s": 47.5,
+    "video_view_total_time_s": 44598.8
    },
    "facebook": {
     "ok": true,
