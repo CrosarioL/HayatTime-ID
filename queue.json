@@ -106,7 +106,8 @@
   "comment": "",
   "status": "pending",
   "priority": 4,
-  "sha256": "eab85ae32bc406b88700fc4fe20eb60e71ef58aa39b444f895c11b9b7f99410a"
+  "sha256": "eab85ae32bc406b88700fc4fe20eb60e71ef58aa39b444f895c11b9b7f99410a",
+  "not_before": "2026-12-23T09:30:00Z"
  },
  {
   "file": "hayattime_id_unanswered_dua_3d_clay.mp4",
@@ -114,6 +115,7 @@
   "comment": "",
   "status": "pending",
   "priority": 4,
-  "sha256": "166ca9555621727af8f00c13bedf4d3b635ec9b3842d88be5fa551ac948cf0e7"
+  "sha256": "166ca9555621727af8f00c13bedf4d3b635ec9b3842d88be5fa551ac948cf0e7",
+  "not_before": "2026-12-24T09:30:00Z"
  }
 ]
