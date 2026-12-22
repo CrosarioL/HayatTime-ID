@@ -50,9 +50,18 @@
  },
  {
   "file": "hayattime_id_android_soon.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "1133c0b366997c45211424fb003402a2f83f8d722a2c86f25ec7cc0a97c7d9ad",
-  "added_at": "2026-12-21T09:59:44Z"
+  "added_at": "2026-12-21T09:59:44Z",
+  "results": {
+   "ig": {
+    "id": "18101933204679774"
+   },
+   "fb": {
+    "id": "1475729294672413"
+   }
+  },
+  "posted_at": "2026-12-22T21:36:31Z"
  }
 ]
