@@ -88,7 +88,8 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "d5cd5d65c18fc3be84eaabf8d8e49e7676ccf11fde7adabb3c0e8d81d33b1472"
+  "sha256": "d5cd5d65c18fc3be84eaabf8d8e49e7676ccf11fde7adabb3c0e8d81d33b1472",
+  "not_before": "2026-12-23T12:30:00Z"
  },
  {
   "file": "hayattime_id_dating_tribunal.mp4",
@@ -96,6 +97,7 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "0e14e4558fec674d373839011c1dccd9f329e69225065e16fce7faf971277657"
+  "sha256": "0e14e4558fec674d373839011c1dccd9f329e69225065e16fce7faf971277657",
+  "not_before": "2026-12-24T12:30:00Z"
  }
 ]
