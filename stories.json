@@ -33,10 +33,27 @@
  },
  {
   "file": "hayattime_id_update_soon.jpg",
-  "status": "pending",
+  "status": "partial",
   "priority": 1,
   "sha": "1ff805d8d53e1b8ad57a451f2a69b1b92bbaffaeeb4889d0379ea6a07e91f626",
-  "added_at": "2026-12-21T09:59:44Z"
+  "added_at": "2026-12-21T09:59:44Z",
+  "results": {
+   "ig": {
+    "id": "18148989988597750"
+   },
+   "fb": {
+    "error": {
+     "error": {
+      "message": "(#4) Application request limit reached",
+      "type": "OAuthException",
+      "is_transient": true,
+      "code": 4,
+      "fbtrace_id": "Ao92d_-IIMkjZpcJ6zCoKtd"
+     }
+    }
+   }
+  },
+  "posted_at": "2026-12-22T09:49:08Z"
  },
  {
   "file": "hayattime_id_android_soon.jpg",
