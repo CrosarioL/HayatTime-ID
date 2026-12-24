@@ -148,7 +148,8 @@
   "comment": "",
   "status": "pending",
   "priority": 5,
-  "sha256": "6d3bbe83356279bba23a4a19bc03d28b9895dd0c8d46f4d7302cf74e4d9e81c7"
+  "sha256": "6d3bbe83356279bba23a4a19bc03d28b9895dd0c8d46f4d7302cf74e4d9e81c7",
+  "not_before": "2026-12-25T04:00:00Z"
  },
  {
   "file": "hayattime_id_the_earth_will_vomit_gold_variation.mp4",
@@ -156,6 +157,7 @@
   "comment": "",
   "status": "pending",
   "priority": 5,
-  "sha256": "ba3a34e2e8696fa4b35a3c8da027dd7a05b17eaf6f2a4d079b23e738d2b0e2e6"
+  "sha256": "ba3a34e2e8696fa4b35a3c8da027dd7a05b17eaf6f2a4d079b23e738d2b0e2e6",
+  "not_before": "2026-12-26T04:00:00Z"
  }
 ]
