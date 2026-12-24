@@ -1,0 +1,27 @@
+name: Comments
+
+# Hourly backup filter: hides comments with obvious insults (list in comments.py). Never posts, replies or deletes.
+# The cloud comment guard reads everything 4 times a day through comments_cloud.yml.
+on:
+  schedule:
+    - cron: '33 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            comments.py
+            brand.json
+          sparse-checkout-cone-mode: false
+      - name: Hide obvious insults
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 comments.py auto
