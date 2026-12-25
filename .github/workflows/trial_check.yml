@@ -1,0 +1,50 @@
+name: Trial reel check
+
+# Asks Instagram whether this account may make trial reels: prepares one and reports the answer. NEVER publishes it
+# (an unpublished one disappears by itself after 24 hours).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            brand.json
+            queue.json
+          sparse-checkout-cone-mode: false
+      - name: Prepare a trial (not published)
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request
+          G, T = 'https://graph.facebook.com/v24.0', os.environ['META_TOKEN']
+          B = json.load(open('brand.json')); ig = B['ig_user_id']
+          def call(p, data=None, **q):
+              q['access_token'] = T
+              body = urllib.parse.urlencode({**(data or {}), **q}).encode()
+              req = urllib.request.Request(f'{G}/{p}', data=body) if data else f'{G}/{p}?' + body.decode()
+              try:
+                  return json.load(urllib.request.urlopen(req, timeout=60))
+              except urllib.error.HTTPError as e:
+                  return json.loads(e.read())
+          print('account', call(ig, fields='username,followers_count'))
+          f = [x['file'] for x in json.load(open('queue.json')) if x['status'] == 'posted'][-1]
+          url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main/videos/{f}"
+          c = call(f'{ig}/media', {'media_type': 'REELS', 'video_url': url, 'caption': 'check',
+                                   'trial_params': '{"graduation_strategy":"MANUAL"}', 'share_to_feed': 'false'})
+          print('trial prepared:', c)
+          for _ in range(40):
+              if 'id' not in c: break
+              s = call(c['id'], fields='status_code,status')
+              if s.get('status_code') != 'IN_PROGRESS':
+                  print('trial status:', s); break
+              time.sleep(10)
+          PY
