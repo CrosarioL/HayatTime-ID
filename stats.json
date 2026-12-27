@@ -1,31 +1,19 @@
 {
  "brand": "HayatTime Indonesia",
- "updated": "2026-12-26T22:29:55Z",
+ "updated": "2026-12-27T04:58:00Z",
  "slots_utc": [
   "04:47",
   "09:47",
   "12:47"
  ],
- "last_slot": "2026-12-26T12:47",
+ "last_slot": "2026-12-27T04:47",
  "queue": {
-  "pending": 1,
-  "posted": 12,
+  "pending": 0,
+  "posted": 13,
   "partial": 0,
-  "next_up": [
-   "Pernah ngumpet di dapur buat makan saat Ramadan karena lagi haid? Ini yang jarang dikasih tahu ke ka"
-  ],
-  "upcoming": [
-   {
-    "file": "hayattime_id_period_in_ramadan.mp4",
-    "hook": "Pernah ngumpet di dapur buat makan saat Ramadan karena lagi haid? Ini yang jarang dikasih tahu ke kamu.",
-    "idea": "Period in Ramadan (Moon Days)",
-    "format": "3D clay",
-    "thumb": "data:image/jpeg;base64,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"
-   }
-  ],
-  "pending_formats": [
-   "3D clay"
-  ]
+  "next_up": [],
+  "upcoming": [],
+  "pending_formats": []
  },
  "platforms": {
   "instagram": true,
@@ -37,7 +25,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.id",
-   "followers": 1040
+   "followers": 1057
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -47,10 +35,6 @@
  },
  "account_views": {
   "instagram": [
-   {
-    "date": "2026-12-12",
-    "views": 0
-   },
    {
     "date": "2026-12-13",
     "views": 0
@@ -102,13 +86,13 @@
    {
     "date": "2026-12-25",
     "views": 9541
+   },
+   {
+    "date": "2026-12-26",
+    "views": 9576
    }
   ],
   "facebook": [
-   {
-    "date": "2026-12-12",
-    "views": 0
-   },
    {
     "date": "2026-12-13",
     "views": 0
@@ -160,14 +144,14 @@
    {
     "date": "2026-12-25",
     "views": 2
+   },
+   {
+    "date": "2026-12-26",
+    "views": 2
    }
   ],
   "facebook_metric": "page_media_view",
   "instagram_follows": [
-   {
-    "date": "2026-12-12",
-    "follows": 0
-   },
    {
     "date": "2026-12-13",
     "follows": 0
@@ -219,13 +203,13 @@
    {
     "date": "2026-12-25",
     "follows": 65
+   },
+   {
+    "date": "2026-12-26",
+    "follows": 0
    }
   ],
   "facebook_follows": [
-   {
-    "date": "2026-12-12",
-    "follows": 0
-   },
    {
     "date": "2026-12-13",
     "follows": 0
@@ -276,6 +260,10 @@
    },
    {
     "date": "2026-12-25",
+    "follows": 0
+   },
+   {
+    "date": "2026-12-26",
     "follows": 0
    }
   ],
@@ -475,27 +463,27 @@
    }
   },
   "last_7_days": {
-   "views": 213267,
+   "views": 215819,
    "views/follow_type": {
-    "UNKNOWN": 46,
-    "FOLLOWER": 5623,
-    "NON_FOLLOWER": 207598
+    "UNKNOWN": 47,
+    "FOLLOWER": 5762,
+    "NON_FOLLOWER": 210010
    },
    "views/media_product_type": {
     "STORY": 747,
-    "REEL": 212520
+    "REEL": 215072
    },
-   "reach": 166130,
+   "reach": 167816,
    "reach/follow_type": {
-    "FOLLOWER": 620,
-    "NON_FOLLOWER": 165739
+    "NON_FOLLOWER": 167490,
+    "FOLLOWER": 632
    },
    "reach/media_product_type": {
-    "REEL": 166130,
-    "STORY": 221
+    "STORY": 221,
+    "REEL": 167816
    },
-   "accounts_engaged": 28730,
-   "total_interactions": 35152,
+   "accounts_engaged": 29033,
+   "total_interactions": 35723,
    "profile_links_taps": 0
   },
   "refused": {
@@ -504,7 +492,7 @@
  },
  "metrics_checked": {
   "instagram": {
-   "checked_on": "18116889083181123",
+   "checked_on": "18045540080646475",
    "ok": [
     "views",
     "reach",
@@ -528,7 +516,7 @@
    }
   },
   "facebook": {
-   "checked_on": "1852756152682313",
+   "checked_on": "2048461842788662",
    "ok": [
     "blue_reels_play_count",
     "fb_reels_total_plays",
@@ -551,6 +539,57 @@
  },
  "posts": [
   {
+   "file": "hayattime_id_period_in_ramadan.mp4",
+   "posted_at": "2026-12-27T04:54:20Z",
+   "status": "posted",
+   "hook": "Pernah ngumpet di dapur buat makan saat Ramadan karena lagi haid? Ini yang jarang dikasih tahu ke kamu.",
+   "idea": "Period in Ramadan (Moon Days)",
+   "format": "3D clay",
+   "length_s": 87.1,
+   "thumb": "data:image/jpeg;base64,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",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DhcHL4oRfbm/",
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "reels_skip_rate": 0,
+    "avg_watch_time_s": 0.0,
+    "video_view_total_time_s": 0.0
+   },
+   "trial": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DhcG5RVzKbx/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "reels_skip_rate": 0,
+    "avg_watch_time_s": 0.0,
+    "video_view_total_time_s": 0.0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/2048461842788662/",
+    "views": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "avg_time_watched_s": 0.0,
+    "view_time_s": 0.0,
+    "post_video_followers": 0,
+    "post_video_social_actions": {},
+    "retention_pct": [],
+    "likes": 0
+   }
+  },
+  {
    "file": "hayattime_id_ya_juj_and_ma_juj.mp4",
    "posted_at": "2026-12-26T12:54:56Z",
    "status": "posted",
@@ -562,16 +601,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhaZgaeJdXL/",
-    "views": 229,
-    "reach": 181,
-    "likes": 5,
+    "views": 258,
+    "reach": 198,
+    "likes": 7,
     "comments": 2,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 10,
-    "reels_skip_rate": 39.3,
-    "avg_watch_time_s": 25.3,
-    "video_view_total_time_s": 4511.1
+    "total_interactions": 12,
+    "reels_skip_rate": 42,
+    "avg_watch_time_s": 23.6,
+    "video_view_total_time_s": 4716.5
    },
    "trial": {
     "ok": true,
@@ -613,16 +652,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhaE1-MBh8j/",
-    "views": 635,
-    "reach": 453,
-    "likes": 57,
+    "views": 693,
+    "reach": 484,
+    "likes": 66,
     "comments": 4,
-    "shares": 8,
-    "saved": 7,
-    "total_interactions": 85,
-    "reels_skip_rate": 29.9,
-    "avg_watch_time_s": 21.5,
-    "video_view_total_time_s": 9907.7
+    "shares": 9,
+    "saved": 8,
+    "total_interactions": 98,
+    "reels_skip_rate": 29.8,
+    "avg_watch_time_s": 21.2,
+    "video_view_total_time_s": 10750.1
    },
    "trial": {
     "ok": true,
@@ -664,16 +703,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhZiVUoFRz6/",
-    "views": 274,
-    "reach": 207,
-    "likes": 15,
+    "views": 297,
+    "reach": 220,
+    "likes": 16,
     "comments": 2,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 18,
-    "reels_skip_rate": 32.7,
-    "avg_watch_time_s": 20.3,
-    "video_view_total_time_s": 4311.7
+    "total_interactions": 19,
+    "reels_skip_rate": 33.9,
+    "avg_watch_time_s": 19.7,
+    "video_view_total_time_s": 4482.2
    },
    "trial": {
     "ok": false,
@@ -705,16 +744,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhW9UW4NXlB/",
-    "views": 294,
-    "reach": 189,
-    "likes": 15,
-    "comments": 4,
+    "views": 313,
+    "reach": 200,
+    "likes": 16,
+    "comments": 6,
     "shares": 5,
-    "saved": 3,
-    "total_interactions": 31,
-    "reels_skip_rate": 59.2,
+    "saved": 4,
+    "total_interactions": 35,
+    "reels_skip_rate": 59.3,
     "avg_watch_time_s": 17.3,
-    "video_view_total_time_s": 3583.5
+    "video_view_total_time_s": 3793.6
    },
    "facebook": {
     "ok": true,
@@ -742,16 +781,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhVPfOAhg7D/",
-    "views": 444,
-    "reach": 294,
+    "views": 460,
+    "reach": 303,
     "likes": 27,
     "comments": 4,
     "shares": 0,
     "saved": 2,
     "total_interactions": 36,
-    "reels_skip_rate": 48.2,
-    "avg_watch_time_s": 27.5,
-    "video_view_total_time_s": 8353.3
+    "reels_skip_rate": 48.4,
+    "avg_watch_time_s": 27.4,
+    "video_view_total_time_s": 8643.5
    },
    "facebook": {
     "ok": true,
@@ -779,16 +818,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhU63SPhWDt/",
-    "views": 298,
-    "reach": 178,
+    "views": 308,
+    "reach": 185,
     "likes": 18,
     "comments": 2,
     "shares": 1,
     "saved": 2,
     "total_interactions": 26,
-    "reels_skip_rate": 52.9,
-    "avg_watch_time_s": 23.0,
-    "video_view_total_time_s": 4301.2
+    "reels_skip_rate": 52.6,
+    "avg_watch_time_s": 22.5,
+    "video_view_total_time_s": 4386.3
    },
    "facebook": {
     "ok": true,
@@ -816,16 +855,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhSqpsrRon0/",
-    "views": 589,
-    "reach": 347,
+    "views": 609,
+    "reach": 356,
     "likes": 31,
     "comments": 6,
     "shares": 3,
     "saved": 7,
     "total_interactions": 55,
-    "reels_skip_rate": 50.4,
-    "avg_watch_time_s": 26.9,
-    "video_view_total_time_s": 9834.3
+    "reels_skip_rate": 50,
+    "avg_watch_time_s": 26.6,
+    "video_view_total_time_s": 9975.0
    },
    "facebook": {
     "ok": true,
@@ -853,16 +892,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhSWClFSnSq/",
-    "views": 379,
-    "reach": 292,
+    "views": 393,
+    "reach": 300,
     "likes": 21,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 22,
-    "reels_skip_rate": 59.5,
-    "avg_watch_time_s": 18.9,
-    "video_view_total_time_s": 5557.6
+    "reels_skip_rate": 59.4,
+    "avg_watch_time_s": 18.6,
+    "video_view_total_time_s": 5609.0
    },
    "facebook": {
     "ok": true,
@@ -932,16 +971,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhRB_b0R-IS/",
-    "views": 453,
-    "reach": 334,
+    "views": 467,
+    "reach": 342,
     "likes": 35,
     "comments": 9,
     "shares": 21,
-    "saved": 14,
-    "total_interactions": 84,
-    "reels_skip_rate": 51.8,
-    "avg_watch_time_s": 15.2,
-    "video_view_total_time_s": 5156.7
+    "saved": 15,
+    "total_interactions": 85,
+    "reels_skip_rate": 52.1,
+    "avg_watch_time_s": 15.1,
+    "video_view_total_time_s": 5297.9
    },
    "facebook": {
     "ok": true,
@@ -969,16 +1008,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK_dKKNN5X/",
-    "views": 127481,
-    "reach": 99748,
-    "likes": 11077,
+    "views": 127888,
+    "reach": 99996,
+    "likes": 11126,
     "comments": 419,
     "shares": 377,
-    "saved": 1433,
-    "total_interactions": 13920,
-    "reels_skip_rate": 23.2,
+    "saved": 1435,
+    "total_interactions": 13971,
+    "reels_skip_rate": 23.1,
     "avg_watch_time_s": 51.6,
-    "video_view_total_time_s": 5347246.2
+    "video_view_total_time_s": 5363861.7
    },
    "facebook": {
     "ok": true,
@@ -1006,16 +1045,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhKwwe4JdcE/",
-    "views": 82986,
-    "reach": 70110,
-    "likes": 13453,
-    "comments": 1383,
-    "shares": 1473,
-    "saved": 3664,
-    "total_interactions": 21446,
+    "views": 84966,
+    "reach": 71777,
+    "likes": 13766,
+    "comments": 1404,
+    "shares": 1532,
+    "saved": 3745,
+    "total_interactions": 21964,
     "reels_skip_rate": 25.6,
-    "avg_watch_time_s": 49.0,
-    "video_view_total_time_s": 3425934.5
+    "avg_watch_time_s": 49.1,
+    "video_view_total_time_s": 3509255.4
    },
    "facebook": {
     "ok": true,
@@ -1085,16 +1124,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhMqGgsQ7CI/",
-    "views": 1717,
-    "reach": 1280,
-    "likes": 146,
+    "views": 1736,
+    "reach": 1299,
+    "likes": 147,
     "comments": 13,
     "shares": 89,
-    "saved": 38,
-    "total_interactions": 305,
-    "reels_skip_rate": 52.4,
-    "avg_watch_time_s": 40.0,
-    "video_view_total_time_s": 51544.9
+    "saved": 39,
+    "total_interactions": 307,
+    "reels_skip_rate": 52.1,
+    "avg_watch_time_s": 39.7,
+    "video_view_total_time_s": 51772.3
    },
    "facebook": {
     "ok": true,
